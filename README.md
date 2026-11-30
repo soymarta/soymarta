@@ -1,14 +1,11 @@
 <div align="center">
+<!-- <p align="center">
+  <img src="https://i.postimg.cc/ZKtDBcnk/gif.gif" width="400"/>
+</p> -->
 
-# saturno
 
-<p align="center">
-  <img src="https://i.postimg.cc/ZKtDBcnk/gif.gif" width="400" alt="GIF animado"/>
-</p>
 
-</div>
-
-## The point of view
+<!-- # 𝑨𝒅 𝒂𝒔𝒕𝒓𝒂 𝒑𝒆𝒓 𝒂𝒔𝒑𝒆𝒓𝒂 -->
 
 > Building useful things and learning in public.
 
@@ -58,3 +55,4 @@
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=soymarta&limit=5&theme=gruvbox&combine_all_yearly_contributions=true)
+</div>
