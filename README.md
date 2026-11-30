@@ -5,7 +5,14 @@
 
 
 
-<!-- # 𝑨𝒅 𝒂𝒔𝒕𝒓𝒂 𝒑𝒆𝒓 𝒂𝒔𝒑𝒆𝒓𝒂 -->
+<!-- # 𝑨𝒅 𝒂𝒔𝒕𝒓𝒂 𝒑𝒆𝒓 𝒂𝒔𝒑𝒆𝒓𝒂 
+<p align="center">
+  <img align="left" width="40%" src="https://readme-typing-svg.demolab.com?font=MatrixType&size=17&duration=1700&pause=100&color=34CA37&background=000000&multiline=true&repeat=false&width=500&height=260&lines=marta%40localhost%3A~%24+whoami;Marta;marta%40localhost%3A~%24+cat+about_me.txt;Computer+Science+Student+%40+UGR;Based+in+Spain;marta%40localhost%3A~%24+ls+interests%2F;Cybersecurity%2F;Software_Development%2F;marta%40localhost%3A~%24+ls+-p+skills%2F;C%2B%2B%2F%E3%85%A4%E3%85%A4Java%2F%E3%85%A4%E3%85%A4Python%2F%E3%85%A4%E3%85%A4Ruby%2F" alt="Typing SVG" />
+  <img align="right" width="38%" src="URL_DE_TU_GIF" />
+</p>
+-->
+<br clear="both">
+
 
 > Building useful things and learning in public.
 
