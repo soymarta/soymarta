@@ -46,12 +46,6 @@
 
 <a href="https://github.com/soymarta">GitHub</a>
 
-<p align="center"><sub>saturno · Founder profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
-
-
-
-
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/soymarta) 
 
@@ -64,5 +58,3 @@
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=soymarta&limit=5&theme=gruvbox&combine_all_yearly_contributions=true)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
