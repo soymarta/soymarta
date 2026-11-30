@@ -2,7 +2,9 @@
 
 # saturno
 
-![GIF](https://i.postimg.cc/ZKtDBcnk/gif.gif)
+<p align="center">
+  <img src="https://i.postimg.cc/ZKtDBcnk/gif.gif" width="400" alt="GIF animado"/>
+</p>
 
 </div>
 
