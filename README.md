@@ -29,7 +29,7 @@
   </tr>
 </table>
 <p align="center">
-  <img src="https://i.postimg.cc/QNBp4Kvj/blanco.png" width="600"/>
+  <img src="https://i.postimg.cc/QNBp4Kvj/blanco.png" width="1000"/>
 </p> 
 <p align="center">
   <img src="https://i.postimg.cc/VNdyrFZh/dot-loop.gif" width="600"/>
