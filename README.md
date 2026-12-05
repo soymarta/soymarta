@@ -29,6 +29,9 @@
   </tr>
 </table>
 <p align="center">
+  <img src="https://i.postimg.cc/vBZ46CFz/blanco.png" width="600"/>
+</p> 
+<p align="center">
   <img src="https://i.postimg.cc/VNdyrFZh/dot-loop.gif" width="600"/>
 </p> 
 <br clear="both">
