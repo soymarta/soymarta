@@ -31,8 +31,5 @@
 <p align="center">
   <img src="https://i.postimg.cc/QNBp4Kvj/blanco.png" width="1000"/>
 </p> 
-<p align="center">
-  <img src="https://i.postimg.cc/VNdyrFZh/dot-loop.gif" width="800"/>
-</p>
 <br clear="both">
 </div>
