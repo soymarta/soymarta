@@ -1,6 +1,6 @@
 <div align="center">
 <p align="center">
-  <img src="https://i.postimg.cc/ZKtDBcnk/gif.gif" width="400" alt="✦"/>
+  <img src="https://i.postimg.cc/ZKtDBcnk/gif.gif" width="300" alt="✦"/>
 </p> 
 
 
