@@ -9,15 +9,9 @@
 <table width="100%">
   <tr>
     <td colspan="2" align="center">
-      <a href="github.com/soymarta/">
-        <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-      </a>
-      <a href="https://www.linkedin.com/in/soymarta/">
-        <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-      </a>
-      <a href="mailto:martagonzalezg.9@gmail.com">
-        <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-      </a>
+      <a href="github.com/soymarta/"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+      <a href="https://www.linkedin.com/in/soymarta/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+      <a href="mailto:martagonzalezg.9@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
     </td>
   </tr>
   <tr>
@@ -35,7 +29,7 @@
   </tr>
 </table>
 <p align="center">
-  <img src="https://i.postimg.cc/VNdyrFZh/dot-loop.gif" width="400"/>
+  <img src="https://i.postimg.cc/VNdyrFZh/dot-loop.gif" width="600"/>
 </p> 
 <br clear="both">
 </div>
